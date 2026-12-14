@@ -5,5 +5,5 @@
   Leave the value empty to display "Invitation link coming soon" instead.
 */
 window.YGGDRASIL_CONFIG = {
-  whatsappCommunityUrl: "https://chat.whatsapp.com/Kx3xWIxFUmy6t8TmfVHjdT"
+  whatsappCommunityUrl: "https://chat.whatsapp.com/J1J2TdbuKot43tf8iG7sze"
 };
